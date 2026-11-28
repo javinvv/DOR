@@ -1,0 +1,217 @@
+/* ESTILOS INICIALES DEL PROYECTO
+   Los estilos de maquetación con Flexbox, Grid y responsive están pendientes.
+   Puedes modificar y probar estos archivos durante el examen.
+   Lo que se corrige son las respuestas en papel.
+
+   NO MODIFIQUES NINGÚN ESTILO POR ENCIMA DE LA LÍNEA INDICADA
+*/
+:root {
+  --tinta: #172b45;
+  --muted: #64748b;
+  --fondo: #f5f7fb;
+  --accent: #5b40c7;
+  --borde: #e1e6f0;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--fondo);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--tinta);
+  line-height: 1.5;
+}
+a {
+  color: inherit;
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+.cabecera {
+  background: #fff;
+  border-bottom: 1px solid var(--borde);
+}
+.cabecera-contenido {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px 20px;
+}
+.marca {
+  color: var(--tinta);
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  text-decoration: none;
+}
+.marca span {
+  color: var(--accent);
+}
+.menu a {
+  color: #45546e;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.menu a:hover,
+.menu a:focus {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+.introduccion {
+  background: #eae5ff;
+  padding: 28px;
+  border-radius: 18px;
+  margin-bottom: 28px;
+}
+.introduccion h1 {
+  font-size: clamp(26px, 4vw, 40px);
+  margin: 6px 0 12px;
+  letter-spacing: -0.04em;
+}
+.introduccion p {
+  margin-bottom: 0;
+}
+.etiqueta {
+  font-weight: bold;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: #5035b2;
+}
+.seccion-actividades h2,
+.lateral h2,
+.registro h2 {
+  font-size: 24px;
+  letter-spacing: -0.03em;
+  margin-bottom: 4px;
+}
+.subtitulo {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.tarjeta {
+  background: white;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+.ilustracion {
+  min-height: 92px;
+  text-align: center;
+  padding: 22px;
+  font-size: 40px;
+}
+.ilustracion--violeta {
+  background: #ddd0ff;
+}
+.ilustracion--azul {
+  background: #cbe5ff;
+}
+.ilustracion--naranja {
+  background: #ffe0bc;
+}
+.ilustracion--verde {
+  background: #d7f5d9;
+}
+.ilustracion--rosa {
+  background: #ffd8e5;
+}
+.ilustracion--cian {
+  background: #d7f1f5;
+}
+.tarjeta-cuerpo {
+  padding: 16px 18px 18px;
+}
+.categoria {
+  color: #634ac4;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+.tarjeta h3 {
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+.tarjeta-cuerpo > p:not(.categoria) {
+  color: #526179;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.fecha {
+  font-size: 12px;
+  font-weight: 700;
+}
+.lateral {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 22px;
+  margin-top: 16px;
+}
+.lateral h3 {
+  font-size: 17px;
+  margin-top: 24px;
+}
+.lateral > p:not(.aviso) {
+  color: #526179;
+  font-size: 14px;
+}
+.aviso {
+  font-size: 14px;
+}
+.boton-inscripcion {
+  margin-top: 8px;
+}
+.registro {
+  margin-top: 30px;
+  background: white;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 24px;
+}
+.registro > p {
+  color: var(--muted);
+}
+.campo {
+  margin-bottom: 16px;
+}
+.campo label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.campo input {
+  display: block;
+  width: 100%;
+  border: 1px solid #bcc5d3;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+}
+.pie {
+  color: #7c879b;
+  font-size: 12px;
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid var(--borde);
+}
+
+/* 
+
+###################################################################################################
+
+ESCRIBE LAS MODIFICACIONES A PARTIR DE ESTA LÍNEA
+
+*/

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Senderos Abiertos | Actividades</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="franja-interior">
+      <a class="marca" href="#inicio">senderos<span>abiertos</span></a>
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a href="#rutas">Rutas</a>
+        <a href="#recomendaciones">Recomendaciones</a>
+        <a href="#consultas">Consultas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor" id="inicio">
+    <section class="introduccion">
+      <span class="etiqueta">PLANES AL AIRE LIBRE</span>
+      <h1>Tu próxima ruta empieza aquí</h1>
+      <p>Consulta itinerarios, propuestas tranquilas y actividades para descubrir la naturaleza.</p>
+      <div class="filtros">
+        <a href="#rutas">Rutas familiares</a>
+        <a href="#rutas">Rutas circulares</a>
+        <a href="#rutas">Dificultad media</a>
+      </div>
+    </section>
+
+    <div class="columna-doble" id="rutas">
+      <section class="seccion-catalogo">
+        <h2>Rutas para descubrir</h2>
+        <p class="subtitulo">Propuestas de recorrido y observación.</p>
+        <div class="rutas">
+          <article class="tarjeta ruta-ancha">
+            <div class="ilustracion" aria-hidden="true">🌲</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Bosque</p>
+              <h3>Camino de las hayas</h3>
+              <p>Un paseo bajo árboles y sombra suave.</p>
+              <span class="dato">Fácil</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🌊</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Costa</p>
+              <h3>Sendero del litoral</h3>
+              <p>Vistas del océano y formaciones rocosas.</p>
+              <span class="dato">Moderada</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🌄</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Amanecer</p>
+              <h3>Mirador de la cumbre</h3>
+              <p>Un recorrido temprano con vistas panorámicas.</p>
+              <span class="dato">Moderada</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🦋</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Biodiversidad</p>
+              <h3>Ruta de los polinizadores</h3>
+              <p>Observa insectos y flores en su entorno.</p>
+              <span class="dato">Fácil</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🏞️</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Barranco</p>
+              <h3>Senda del barranco</h3>
+              <p>Un itinerario entre cauces y vegetación.</p>
+              <span class="dato">Media</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🌿</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Flora</p>
+              <h3>Jardín natural</h3>
+              <p>Descubre plantas y paisajes del entorno.</p>
+              <span class="dato">Fácil</span>
+            </div>
+          </article>
+        </div>
+      </section>
+      <aside class="lateral" id="recomendaciones">
+        <h2>Antes de salir</h2>
+        <p class="mensaje">Comprueba la meteorología y las condiciones de acceso antes de caminar.</p>
+        <p>Lleva agua y calzado adecuado. Respeta las indicaciones y los senderos señalizados.</p>
+        <a class="boton-explorar" href="#consultas">Consultar recomendaciones</a>
+      </aside>
+    </div>
+
+    <section class="registro" id="consultas">
+      <h2>Haz una consulta</h2>
+      <p>Cuéntanos cómo prefieres organizar tu próxima salida.</p>
+      <form action="#" method="get">
+        <div class="campos-consulta">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre">
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" name="correo" id="correo">
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="pie">Senderos Abiertos | Proyecto ficticio para la prueba de evaluación de DOR</footer>
+</body>
+</html>

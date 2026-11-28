@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mercado Local | Actividades</title>
+  <!-- Enlaza aquí la hoja de estilos local de Bootstrap durante el examen. -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-interna">
+      <a class="marca" href="#inicio">mercado<span>local</span></a>
+      <nav class="menu-principal" aria-label="Navegación principal">
+        <a href="#puestos">Puestos</a>
+        <a href="#informacion">Información</a>
+        <a href="#contacto">Contactar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor" id="inicio">
+    <section class="introduccion">
+      <span class="etiqueta">COMERCIO DE BARRIO</span>
+      <h1>Hecho cerca, pensado para durar</h1>
+      <p>Descubre productos artesanos, pequeñas marcas y propuestas de consumo responsable.</p>
+      <div class="acciones">
+        <a href="#puestos">Ver productos</a>
+        <a href="#puestos">Conocer el mercado</a>
+      </div>
+    </section>
+
+    <div class="zona-central" id="puestos">
+      <section class="seccion-catalogo">
+        <h2>Puestos destacados</h2>
+        <p class="subtitulo">Seis propuestas para descubrir y apoyar.</p>
+        <div class="catalogo">
+          <article class="tarjeta producto-especial">
+            <div class="ilustracion" aria-hidden="true">🧺</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Cestería</p>
+              <h3>Fibras del entorno</h3>
+              <p>Piezas trenzadas a mano para cada día.</p>
+              <span class="dato">Artesanía</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🧼</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Jabones</p>
+              <h3>Cuidado natural</h3>
+              <p>Cosmética sencilla, elaborada en pequeños lotes.</p>
+              <span class="dato">Higiene</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🍯</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Mieles</p>
+              <h3>Sabores de origen</h3>
+              <p>Variedades producidas por apicultores locales.</p>
+              <span class="dato">Alimentación</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🪴</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Vivero</p>
+              <h3>Plantas de temporada</h3>
+              <p>Cultiva un rincón verde en casa.</p>
+              <span class="dato">Jardinería</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">🧵</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Textil</p>
+              <h3>Taller de costura</h3>
+              <p>Complementos fabricados con tejidos reutilizados.</p>
+              <span class="dato">Moda</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion" aria-hidden="true">☕</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Café</p>
+              <h3>Tueste artesanal</h3>
+              <p>Granos seleccionados y tostados en pequeñas cantidades.</p>
+              <span class="dato">Bebidas</span>
+            </div>
+          </article>
+        </div>
+      </section>
+      <aside class="lateral" id="informacion">
+        <h2>Información del mercado</h2>
+        <p class="aviso">Algunos puestos admiten encargos por adelantado.</p>
+        <p>El mercado reúne proyectos locales con producción limitada.</p>
+        <a class="boton-reserva" href="#contacto">Reservar una visita</a>
+      </aside>
+    </div>
+
+    <section class="registro" id="contacto">
+      <h2>Pide información</h2>
+      <p>Te avisaremos de las próximas ediciones.</p>
+      <form action="#" method="get">
+        <div class="datos-contacto">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre">
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" name="correo" id="correo">
+          </div>
+          <div class="campo">
+            <label for="municipio">Municipio</label>
+            <input type="text" name="municipio" id="municipio">
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="pie">Mercado Local · Proyecto didáctico del examen DOR</footer>
+</body>
+</html>

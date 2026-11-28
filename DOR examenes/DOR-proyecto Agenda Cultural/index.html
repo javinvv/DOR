@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda Cultura | Actividades</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-contenido">
+      <a class="marca" href="#inicio">agenda<span>cultura</span></a>
+      <nav class="menu" aria-label="Navegación principal">
+        <a href="#actividades">Actividades</a>
+        <a href="#informacion">Información</a>
+        <a href="#registro">Inscripción</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor" id="inicio">
+    <section class="introduccion" aria-labelledby="titulo-principal">
+      <span class="etiqueta">AGENDA DE TEMPORADA</span>
+      <h1 id="titulo-principal">La cultura se vive cerca</h1>
+      <p>Descubre talleres, actuaciones y encuentros para disfrutar de tu ciudad.</p>
+    </section>
+
+    <div class="estructura" id="actividades">
+      <section class="seccion-actividades" aria-labelledby="titulo-actividades">
+        <h2 id="titulo-actividades">Próximas actividades</h2>
+        <p class="subtitulo">Seis propuestas para todos los públicos.</p>
+        <div class="tarjetas">
+          <article class="tarjeta tarjeta-destacada">
+            <div class="ilustracion ilustracion--violeta" aria-hidden="true">🎭</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Artes escénicas</p>
+              <h3>Teatro de proximidad</h3>
+              <p>Una tarde de historias, humor y personajes inolvidables.</p>
+              <span class="fecha">Sábado · 18:00</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion ilustracion--azul" aria-hidden="true">🎨</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Taller</p>
+              <h3>Laboratorio de color</h3>
+              <p>Experimenta con técnicas sencillas de pintura.</p>
+              <span class="fecha">Lunes · 17:30</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion ilustracion--naranja" aria-hidden="true">🎵</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Música</p>
+              <h3>Concierto acústico</h3>
+              <p>Un encuentro musical con artistas locales.</p>
+              <span class="fecha">Viernes · 20:00</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion ilustracion--verde" aria-hidden="true">📚</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Lectura</p>
+              <h3>Club de relatos</h3>
+              <p>Conversaciones sobre cuentos cortos contemporáneos.</p>
+              <span class="fecha">Miércoles · 18:30</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion ilustracion--rosa" aria-hidden="true">📸</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Fotografía</p>
+              <h3>Miradas urbanas</h3>
+              <p>Un paseo para descubrir nuevos encuadres.</p>
+              <span class="fecha">Domingo · 10:00</span>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="ilustracion ilustracion--cian" aria-hidden="true">🎬</div>
+            <div class="tarjeta-cuerpo">
+              <p class="categoria">Cine</p>
+              <h3>Cine y conversación</h3>
+              <p>Proyección seguida de un diálogo abierto.</p>
+              <span class="fecha">Jueves · 19:00</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="lateral" id="informacion" aria-labelledby="titulo-lateral">
+        <h2 id="titulo-lateral">Antes de venir</h2>
+        <p class="aviso">Las plazas de algunas actividades son limitadas. Consulta la disponibilidad.</p>
+        <h3>Información útil</h3>
+        <p>La mayoría de las propuestas son gratuitas. Algunas requieren inscripción.</p>
+        <a class="boton-inscripcion" href="#registro">Quiero inscribirme</a>
+      </aside>
+    </div>
+
+    <section class="registro" id="registro" aria-labelledby="titulo-registro">
+      <h2 id="titulo-registro">Recibe las novedades</h2>
+      <p>Déjanos tus datos para conocer las próximas propuestas.</p>
+      <form action="#" method="get">
+        <div class="campos-registro">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre" autocomplete="name">
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" name="correo" id="correo" autocomplete="email">
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="pie">Agenda Cultura | Proyecto ficticio para la prueba de evaluación de DOR</footer>
+</body>
+</html>
