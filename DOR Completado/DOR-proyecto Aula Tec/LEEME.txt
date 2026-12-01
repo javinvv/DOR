@@ -1,0 +1,16 @@
+PROYECTO BASE DEL EXAMEN DOR — MAQUETACIÓN WEB
+
+ARCHIVOS:
+  index.html            Estructura HTML y contenido.
+  css/estilos.css        Estilos iniciales
+  vendor/bootstrap.min.css  Bootstrap CSS 5.3.6, incluido para trabajar sin Internet.
+
+INSTRUCCIONES:
+  1. Abre index.html en el navegador.
+  2. Examina los nombres de clases y los selectores existentes.
+  3. Puedes modificar el HTML y CSS para comprobar tus respuestas.
+  4. En el examen se entregan exclusivamente las respuestas escritas en papel.
+
+La hoja vendor/bootstrap.min.css procede de Bootstrap v5.3.6 (licencia MIT).
+Sitio oficial: https://getbootstrap.com/
+No es necesario cargar JavaScript de Bootstrap para las preguntas del examen.
